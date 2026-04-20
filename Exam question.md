@@ -171,13 +171,9 @@ _Why the other options are incorrect:_
 **8. (1.5 M) A schedule of three database transactions T1, T2, and T3 is shown. Ri(A) and Wi(A) denote read and write of data item A by transaction Ti, i = 1, 2, 3. The transaction T1 aborts at the end. Which other transaction(s) will be required to be rolled back?**
 
 **R1(X), W1(Y), R2(X), R2(Y), R3(Y), ABORT(T1)**
-
 - A) Only T2
-    
 - B) Only T3
-    
 - C) Both T2 and T3
-    
 - D) Neither T2 nor T3
 ### **Answer**
 
